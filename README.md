@@ -9,9 +9,9 @@ Implementación modular en Python del **Código Hamming (7,4)** junto con un sim
 | **Paso 1 — Codificador** | [`src/hamming74/codificador.py`](src/hamming74/codificador.py) | Toma palabras de `k = 4` bits, calcula `r = 3` bits de paridad par en posiciones 1, 2 y 4, produce la palabra de `n = 7` bits y valida la paridad de los 3 grupos. |
 | **Paso 2 — Canal Ruidoso** | [`src/hamming74/canal.py`](src/hamming74/canal.py) | Simula transmisión en canal **Half-Duplex** (con control de colisiones), inyecta error bitwise (`0 -> 1` o `1 -> 0`) y registra la posición alterada. |
 | **Paso 3 — Decodificador** | [`src/hamming74/decodificador.py`](src/hamming74/decodificador.py) | Calcula el vector síndrome `S = (s1, s2, s3)`, identifica la posición exacta del error e invierte el bit para restaurar los 4 bits originales. |
-| **Paso 4 — Reporte BER** | [`docs/REPORTE_BER.md`](docs/REPORTE_BER.md) / [`src/hamming74/reporte_ber.py`](src/hamming74/reporte_ber.py) | Simula transmisión de bloques con error único y barrido probabilístico de ruido, comparando BER sin código vs Hamming (7,4). |
+| **Paso 4 — Reporte BER** | [`docs/REPORTE_BER.md`](docs/REPORTE_BER.md) / [`docs/Reporte_BER_Hamming74.pdf`](docs/Reporte_BER_Hamming74.pdf) | Simula transmisión de bloques con error único y barrido probabilístico de ruido, comparando BER sin código vs Hamming (7,4). |
 | **Pruebas automatizadas** | [`tests/`](tests/) / [`.github/workflows/tests.yml`](.github/workflows/tests.yml) | Suite de 19 pruebas unitarias en `pytest` que cubre las 16 palabras válidas, los 112 casos de error de 1 bit, canal Half-Duplex y reporte BER. |
-| **Arquitectura** | [`docs/ARQUITECTURA.md`](docs/ARQUITECTURA.md) | Documentación técnica de arquitectura, diagrama de flujo, esquema de posiciones y ecuaciones de paridad/síndrome. |
+| **Arquitectura** | [`docs/ARQUITECTURA.md`](docs/ARQUITECTURA.md) / [`docs/Documentacion_Arquitectura_Hamming74.pdf`](docs/Documentacion_Arquitectura_Hamming74.pdf) | Documentación técnica de arquitectura, diagrama de flujo, esquema de posiciones y ecuaciones de paridad/síndrome. |
 
 ## Resumen de resultados verificados
 
